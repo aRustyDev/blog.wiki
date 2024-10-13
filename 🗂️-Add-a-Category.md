@@ -1,5 +1,3 @@
-## 🗂️ Adding a category
-
 To add a new category to your blog, simply go to the src/data/categories.ts file and add it to the array.
 
 Example:
