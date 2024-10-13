@@ -1,5 +1,3 @@
-## ⚡️ Frontmatter
-
 ## Required properties:
 
 - Title
