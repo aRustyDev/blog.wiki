@@ -1,5 +1,3 @@
-## 📝 Activating draft mode
-
 To activate draft mode, add the property **draft: true** to the file, and it will no longer be displayed on the blog.
 
 Example :
